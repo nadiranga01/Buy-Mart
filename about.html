@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About FIVEX | Our Story</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f43f5e',
+                        secondary: '#fb7185',
+                        accent: '#fde047',
+                        dark: '#1e293b',
+                        light: '#fff1f2',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-white text-slate-800 overflow-x-hidden selection:bg-rose-300 selection:text-white pt-20">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-3xl font-serif font-bold text-primary tracking-widest">FIVEX</a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-slate-600 font-medium hover:text-primary transition-colors">Home</a>
+                    <a href="about.html"
+                        class="text-rose-600 font-medium hover:text-primary transition-colors">About</a>
+                    <a href="shop.html" class="text-slate-600 font-medium hover:text-primary transition-colors">Shop</a>
+                    <a href="contact.html"
+                        class="text-slate-600 font-medium hover:text-primary transition-colors">Contact</a>
+                    <a href="shop.html"
+                        class="bg-primary hover:bg-rose-600 text-white px-6 py-2 rounded-full font-medium transition-colors shadow-lg shadow-rose-200">Buy
+                        Now</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-b border-rose-100 absolute w-full left-0 top-full shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-rose-600 font-medium">About</a>
+                <a href="shop.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Shop</a>
+                <a href="contact.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-24 bg-rose-50 relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-64 h-64 bg-rose-200 rounded-full blur-3xl opacity-50 mix-blend-multiply">
+        </div>
+        <div
+            class="absolute left-0 bottom-0 w-80 h-80 bg-orange-100 rounded-full blur-3xl opacity-50 mix-blend-multiply">
+        </div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10 fade-in-up">
+            <h1 class="text-5xl lg:text-6xl font-serif font-bold text-dark mb-6">Our Vision of <span
+                    class="text-primary italic">Beauty</span></h1>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                At FIVEX, we believe that skincare should be an indulgent ritual that delivers real, visible results. We
+                combine the purity of nature with the precision of science to create skincare that transforms.
+            </p>
+        </div>
+    </header>
+
+    <!-- Story Section -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=800&auto=format&fit=crop"
+                        class="rounded-[2rem] shadow-2xl w-full h-[500px] object-cover" alt="Woman applying cream">
+                </div>
+                <div class="fade-in-up" style="animation-delay: 0.2s;">
+                    <h2 class="text-3xl font-serif font-bold text-dark mb-6">Born from a simple idea: Efficacy without
+                        compromise.</h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        FIVEX was founded by a team of dermatologists and botanists who were frustrated by the skincare
+                        industry's reliance on harsh chemicals and empty promises.
+                    </p>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        We spent five years developing our signature complex—testing over 200 variations to find the
+                        perfect balance of hydration, anti-aging, and skin barrier repair. The result is the FIVEX
+                        Cream, our hero product that targets the five core signs of aging simultaneously.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 border-t border-slate-100 pt-8">
+                        <div>
+                            <p class="text-4xl font-serif font-bold text-primary mb-2">5</p>
+                            <p class="text-sm font-bold text-dark uppercase tracking-wider">Years of R&D</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl font-serif font-bold text-primary mb-2">10k+</p>
+                            <p class="text-sm font-bold text-dark uppercase tracking-wider">Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-16 pb-8 border-t border-rose-100 mt-20">
+        <!-- Footer Content same as index -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html"
+                        class="text-3xl font-serif font-bold text-primary tracking-widest block mb-4">FIVEX</a>
+                    <p class="text-slate-500 mb-6 text-sm">Premium skincare crafted with nature's finest ingredients to
+                        bring out your best glow.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">Home</a></li>
+                        <li><a href="about.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">About Us</a></li>
+                        <li><a href="shop.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">Shop</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-100 pt-8 text-center">
+                <p class="text-slate-400 text-sm">&copy; 2026 FIVEX Beauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

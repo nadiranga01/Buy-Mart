@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop FIVEX CREAM | Premium Skincare</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f43f5e',
+                        secondary: '#fb7185',
+                        accent: '#fde047',
+                        dark: '#1e293b',
+                        light: '#fff1f2',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .tabs-btn.active {
+            border-bottom: 2px solid #f43f5e;
+            color: #f43f5e;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-slate-800 overflow-x-hidden selection:bg-rose-300 selection:text-white pt-20">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300 bg-white shadow-sm py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-3xl font-serif font-bold text-primary tracking-widest">FIVEX</a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-slate-600 font-medium hover:text-primary transition-colors">Home</a>
+                    <a href="about.html"
+                        class="text-slate-600 font-medium hover:text-primary transition-colors">About</a>
+                    <a href="shop.html" class="text-rose-600 font-medium hover:text-primary transition-colors">Shop</a>
+                    <a href="contact.html"
+                        class="text-slate-600 font-medium hover:text-primary transition-colors">Contact</a>
+                    <div class="flex items-center gap-4 border-l border-slate-200 pl-4">
+                        <button class="text-slate-600 relative hover:text-primary transition-colors">
+                            <i class="fas fa-shopping-cart text-xl"></i>
+                            <span
+                                class="absolute -top-2 -right-2 bg-primary text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold">1</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center gap-4">
+                    <button class="text-slate-600 relative hover:text-primary transition-colors">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span
+                            class="absolute -top-2 -right-2 bg-primary text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold">1</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-b border-rose-100 absolute w-full left-0 top-full">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">About</a>
+                <a href="shop.html" class="block px-3 py-2 text-rose-600 font-medium">Shop</a>
+                <a href="contact.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Layout Section -->
+    <section class="py-12 md:py-20 lg:py-24 fade-in-up">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm mb-8 text-slate-500">
+                <ol class="list-none p-0 inline-flex">
+                    <li class="flex items-center">
+                        <a href="index.html" class="hover:text-primary">Home</a>
+                        <i class="fas fa-chevron-right text-xs mx-3 text-slate-400"></i>
+                    </li>
+                    <li class="flex items-center">
+                        <a href="shop.html" class="hover:text-primary">Skincare</a>
+                        <i class="fas fa-chevron-right text-xs mx-3 text-slate-400"></i>
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-dark font-medium">FIVEX Premium Cream</span>
+                    </li>
+                </ol>
+            </nav>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
+                <!-- Product Gallery -->
+                <div class="space-y-6">
+                    <div
+                        class="bg-white rounded-[2rem] p-8 shadow-sm border border-slate-100 flex items-center justify-center relative overflow-hidden group">
+                        <!-- Decorative glow -->
+                        <div
+                            class="absolute inset-0 bg-rose-50 opacity-0 group-hover:opacity-100 transition-opacity duration-700">
+                        </div>
+                        <div
+                            class="absolute w-64 h-64 bg-rose-200 rounded-full blur-[80px] opacity-30 group-hover:opacity-60 transition-opacity duration-700">
+                        </div>
+
+                        <img id="main-product-img"
+                            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop"
+                            alt="FIVEX Cream Main"
+                            class="w-full max-w-sm rounded-2xl relative z-10 transform transition-transform duration-500 hover:scale-105 drop-shadow-2xl">
+                    </div>
+
+                    <div class="grid grid-cols-4 gap-4">
+                        <button class="bg-white rounded-xl p-2 border-2 border-primary cursor-pointer thumbnail-btn">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=200&auto=format&fit=crop"
+                                class="w-full rounded-lg object-cover aspect-square" alt="Thumb 1">
+                        </button>
+                        <button
+                            class="bg-white rounded-xl p-2 border-2 border-transparent hover:border-rose-200 cursor-pointer thumbnail-btn">
+                            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=200&auto=format&fit=crop"
+                                class="w-full rounded-lg object-cover aspect-square" alt="Thumb 2">
+                        </button>
+                        <button
+                            class="bg-white rounded-xl p-2 border-2 border-transparent hover:border-rose-200 cursor-pointer thumbnail-btn">
+                            <img src="https://images.unsplash.com/photo-1615397323136-224422e1e07b?q=80&w=200&auto=format&fit=crop"
+                                class="w-full rounded-lg object-cover aspect-square" alt="Thumb 3">
+                        </button>
+                        <button
+                            class="bg-white rounded-xl p-2 border-2 border-transparent hover:border-rose-200 cursor-pointer thumbnail-btn">
+                            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=200&auto=format&fit=crop"
+                                class="w-full rounded-lg object-cover aspect-square" alt="Thumb 4">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="flex flex-col justify-center">
+                    <div
+                        class="bg-rose-100 text-rose-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest inline-block w-max mb-4">
+                        Top Seller</div>
+                    <h1 class="text-4xl lg:text-5xl font-serif font-bold text-dark mb-4">FIVEX Premium Anti-Aging Cream
+                    </h1>
+
+                    <div class="flex items-center mb-6">
+                        <div class="flex text-yellow-400 text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-slate-500 text-sm ml-3 border-l border-slate-300 pl-3">1,245 Reviews</span>
+                    </div>
+
+                    <div class="mb-8">
+                        <span class="text-3xl font-bold text-primary mr-3">$129.00</span>
+                        <span class="text-xl text-slate-400 line-through font-medium">$169.00</span>
+                        <p class="text-sm text-green-600 mt-2 font-medium flex items-center">
+                            <i class="fas fa-check-circle mr-2"></i> In Stock & Ready to Ship
+                        </p>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed mb-8">
+                        Experience the transformational power of <strong>FIVEX</strong>. Our luxurious whipped cream
+                        targets deep wrinkles, dullness, and loss of firmness simultaneously using a bio-engineered
+                        penta-peptide complex. Wake up to skin that looks reborn.
+                    </p>
+
+                    <!-- Add to Cart Widget -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 mb-10">
+                        <div class="flex items-center gap-6 mb-6">
+                            <div class="flex-shrink-0">
+                                <span class="block text-sm font-medium text-slate-700 mb-2">Quantity</span>
+                                <div
+                                    class="flex items-center border border-slate-200 rounded-lg overflow-hidden bg-slate-50">
+                                    <button
+                                        class="px-4 py-2 text-slate-500 hover:text-primary hover:bg-slate-100 transition-colors focus:outline-none"
+                                        onclick="updateQty(-1)">
+                                        <i class="fas fa-minus text-xs"></i>
+                                    </button>
+                                    <input type="text" id="qty-input" value="1"
+                                        class="w-12 text-center bg-transparent font-medium border-x border-slate-200 py-2 focus:outline-none"
+                                        readonly>
+                                    <button
+                                        class="px-4 py-2 text-slate-500 hover:text-primary hover:bg-slate-100 transition-colors focus:outline-none"
+                                        onclick="updateQty(1)">
+                                        <i class="fas fa-plus text-xs"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Size -->
+                            <div class="w-full">
+                                <span class="block text-sm font-medium text-slate-700 mb-2">Size</span>
+                                <select
+                                    class="w-full border border-slate-200 bg-white rounded-lg px-4 py-3 text-slate-700 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent font-medium cursor-pointer">
+                                    <option value="50">50 mL / 1.7 oz</option>
+                                    <option value="100">100 mL / 3.4 oz (+$80)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button
+                                class="w-full bg-primary hover:bg-rose-600 text-white py-4 rounded-xl font-bold text-lg transition-colors shadow-lg shadow-rose-200 flex items-center justify-center gap-3">
+                                <i class="fas fa-shopping-bag"></i> Add to Cart
+                            </button>
+                            <button
+                                class="w-full sm:w-auto bg-dark hover:bg-slate-900 text-white py-4 px-8 rounded-xl font-bold transition-colors shadow-lg flex items-center justify-center whitespace-nowrap">
+                                Buy it Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 border-t border-slate-200 pt-8">
+                        <div class="text-center">
+                            <div
+                                class="w-12 h-12 bg-rose-50 text-primary rounded-full flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h4 class="text-xs font-bold text-dark uppercase mb-1">Free Shipping</h4>
+                            <p class="text-[10px] text-slate-500">Over $50 Worldwide</p>
+                        </div>
+                        <div class="text-center">
+                            <div
+                                class="w-12 h-12 bg-rose-50 text-primary rounded-full flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4 class="text-xs font-bold text-dark uppercase mb-1">30-Day Guarantee</h4>
+                            <p class="text-[10px] text-slate-500">Money back promise</p>
+                        </div>
+                        <div class="text-center">
+                            <div
+                                class="w-12 h-12 bg-rose-50 text-primary rounded-full flex items-center justify-center mx-auto mb-3 text-lg">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h4 class="text-xs font-bold text-dark uppercase mb-1">Cruelty Free</h4>
+                            <p class="text-[10px] text-slate-500">Vegan & No testing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Information Tabs -->
+            <div
+                class="mt-20 max-w-4xl mx-auto bg-white rounded-[2rem] shadow-sm border border-slate-100 overflow-hidden">
+                <div class="flex border-b border-slate-200 overflow-x-auto">
+                    <button
+                        class="tabs-btn active flex-1 py-5 px-6 font-medium text-slate-500 text-center whitespace-nowrap hover:text-primary transition-colors focus:outline-none"
+                        onclick="switchTab(event, 'details')">Product Details</button>
+                    <button
+                        class="tabs-btn flex-1 py-5 px-6 font-medium text-slate-500 text-center whitespace-nowrap hover:text-primary transition-colors focus:outline-none"
+                        onclick="switchTab(event, 'ingredients')">Ingredients</button>
+                    <button
+                        class="tabs-btn flex-1 py-5 px-6 font-medium text-slate-500 text-center whitespace-nowrap hover:text-primary transition-colors focus:outline-none"
+                        onclick="switchTab(event, 'how-to')">How to Use</button>
+                </div>
+
+                <div class="p-8 md:p-12">
+                    <div id="details" class="tab-content block animate-fadeIn">
+                        <h3 class="text-2xl font-serif font-bold text-dark mb-4">The Secret to Timeless Beauty</h3>
+                        <p class="text-slate-600 mb-4 leading-relaxed">FIVEX is more than a moisturizer. It's an
+                            intensive treatment designed by leading dermatologists. By addressing the 5 core signs of
+                            aging—dryness, wrinkles, loss of elasticity, uneven texture, and dullness—FIVEX delivers
+                            comprehensive rejuvenation overnight.</p>
+                        <ul class="list-disc pl-5 text-slate-600 space-y-2 mt-6">
+                            <li>Clinically proven to increase skin elasticity by 42% in 4 weeks.</li>
+                            <li>Provides 48 hours of continuous, time-released hydration.</li>
+                            <li>Dermatologically tested. Non-comedogenic.</li>
+                            <li>Suitable for all skin types, including sensitive skin.</li>
+                        </ul>
+                    </div>
+
+                    <div id="ingredients" class="tab-content hidden animate-fadeIn">
+                        <h3 class="text-2xl font-serif font-bold text-dark mb-4">What's inside matters.</h3>
+                        <p class="text-slate-600 mb-6">Our commitment to clean, effective beauty means avoiding
+                            parabens, sulfates, and artificial fragrances. Every ingredient has a purpose.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-rose-50 rounded-xl p-5">
+                                <h4 class="font-bold text-dark mb-1">Hyaluronic Acid Complex</h4>
+                                <p class="text-sm text-slate-600">Three molecular weights of HA penetrate deeply and
+                                    plump the surface.</p>
+                            </div>
+                            <div class="bg-rose-50 rounded-xl p-5">
+                                <h4 class="font-bold text-dark mb-1">Penta-Peptide Blend</h4>
+                                <p class="text-sm text-slate-600">Stimulates collagen production and helps relax
+                                    expression lines.</p>
+                            </div>
+                            <div class="bg-rose-50 rounded-xl p-5">
+                                <h4 class="font-bold text-dark mb-1">Rosehip & Squalane</h4>
+                                <p class="text-sm text-slate-600">Locks in moisture while repairing the lipid barrier.
+                                </p>
+                            </div>
+                            <div class="bg-rose-50 rounded-xl p-5">
+                                <h4 class="font-bold text-dark mb-1">Vitamin C Ester</h4>
+                                <p class="text-sm text-slate-600">A stable, highly potent brightening agent that fades
+                                    dark spots.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="how-to" class="tab-content hidden animate-fadeIn">
+                        <h3 class="text-2xl font-serif font-bold text-dark mb-4">Your Daily Ritual</h3>
+                        <div class="space-y-6 mt-6">
+                            <div class="flex gap-6">
+                                <div
+                                    class="w-12 h-12 flex-shrink-0 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl font-serif">
+                                    1</div>
+                                <div>
+                                    <h4 class="font-bold text-dark text-lg mb-2">Cleanse & Tone</h4>
+                                    <p class="text-slate-600">Start with a perfectly clean canvas. Gently cleanse and
+                                        apply your favorite toner or essence.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div
+                                    class="w-12 h-12 flex-shrink-0 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl font-serif">
+                                    2</div>
+                                <div>
+                                    <h4 class="font-bold text-dark text-lg mb-2">Apply Serums</h4>
+                                    <p class="text-slate-600">If you use targeted serums, apply them before your
+                                        moisturizer.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div
+                                    class="w-12 h-12 flex-shrink-0 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl font-serif">
+                                    3</div>
+                                <div>
+                                    <h4 class="font-bold text-dark text-lg mb-2">Massage FIVEX</h4>
+                                    <p class="text-slate-600">Take a pearl-sized amount of FIVEX Cream. Warm it between
+                                        your fingertips. Gently massage into face and neck using upward strokes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-16 pb-8 border-t border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html"
+                        class="text-3xl font-serif font-bold text-primary tracking-widest block mb-4">FIVEX</a>
+                    <p class="text-slate-500 mb-6 text-sm">Premium skincare crafted with nature's finest ingredients to
+                        bring out your best glow.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">Home</a></li>
+                        <li><a href="about.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">About Us</a></li>
+                        <li><a href="shop.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">Shop</a></li>
+                        <li><a href="contact.html"
+                                class="text-slate-500 hover:text-primary transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Customer Care</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">FAQ</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">Shipping &
+                                Returns</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">Privacy
+                                Policy</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">Terms of
+                                Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Newsletter</h4>
+                    <p class="text-slate-500 text-sm mb-4">Subscribe for updates, tips, and exclusive offers.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Email address"
+                            class="w-full px-4 py-2 border border-rose-200 rounded-l-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary text-sm">
+                        <button type="button"
+                            class="bg-primary text-white px-4 py-2 rounded-r-md hover:bg-rose-600 transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-sm text-center md:text-left">&copy; 2026 FIVEX Beauty. All rights
+                    reserved.</p>
+                <div class="flex items-center gap-4 text-slate-400 text-2xl">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Quantity Logic
+        function updateQty(change) {
+            const input = document.getElementById('qty-input');
+            let val = parseInt(input.value);
+            val += change;
+            if (val < 1) val = 1;
+            if (val > 10) val = 10;
+            input.value = val;
+        }
+
+        // Thumbnail Click Logic
+        const thumbs = document.querySelectorAll('.thumbnail-btn');
+        const mainImg = document.getElementById('main-product-img');
+
+        thumbs.forEach(btn => {
+            btn.addEventListener('click', function () {
+                // Remove active class from all
+                thumbs.forEach(t => {
+                    t.classList.remove('border-primary');
+                    t.classList.add('border-transparent');
+                });
+
+                // Add active class to clicked
+                this.classList.remove('border-transparent');
+                this.classList.add('border-primary');
+
+                // Change main image src
+                const newSrc = this.querySelector('img').src.replace('w=200', 'w=800');
+                mainImg.style.opacity = '0.5';
+                setTimeout(() => {
+                    mainImg.src = newSrc;
+                    mainImg.style.opacity = '1';
+                }, 200);
+            });
+        });
+
+        // Tab Logic
+        function switchTab(evt, tabName) {
+            // Hide all tabs
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => {
+                content.style.display = "none";
+            });
+
+            // Remove active from all buttons
+            const btns = document.querySelectorAll('.tabs-btn');
+            btns.forEach(btn => {
+                btn.className = btn.className.replace(" active", "");
+                btn.style.borderBottom = "none";
+                btn.style.color = "#64748b"; // slate-500
+                btn.style.fontWeight = "500";
+            });
+
+            // Show selected tab
+            document.getElementById(tabName).style.display = "block";
+
+            // Add active to button
+            evt.currentTarget.className += " active";
+        }
+    </script>
+</body>
+
+</html>

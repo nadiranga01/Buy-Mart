@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIVEX CREAM | Reveal Your True Glow</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f43f5e', // rose-500
+                        secondary: '#fb7185', // rose-400
+                        accent: '#fde047', // yellow-300
+                        dark: '#1e293b', // slate-800
+                        light: '#fff1f2', // rose-50
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-light text-slate-800 overflow-x-hidden selection:bg-rose-300 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-morphism shadow-md py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-3xl font-serif font-bold text-primary tracking-widest">FIVEX</a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-rose-600 font-medium hover:text-primary transition-colors">Home</a>
+                    <a href="about.html" class="text-slate-600 font-medium hover:text-primary transition-colors">About</a>
+                    <a href="shop.html" class="text-slate-600 font-medium hover:text-primary transition-colors">Shop</a>
+                    <a href="contact.html" class="text-slate-600 font-medium hover:text-primary transition-colors">Contact</a>
+                    <a href="shop.html" class="bg-primary hover:bg-rose-600 text-white px-6 py-2 rounded-full font-medium transition-colors shadow-lg shadow-rose-200">Buy Now</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-rose-600 font-medium">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">About</a>
+                <a href="shop.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Shop</a>
+                <a href="contact.html" class="block px-3 py-2 text-slate-600 hover:text-primary font-medium">Contact</a>
+                <a href="shop.html" class="block px-3 py-2 mt-4 bg-primary text-white text-center rounded-md font-medium">Buy Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-to-br from-rose-50 to-orange-50">
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-rose-200 opacity-20 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 rounded-full bg-orange-200 opacity-20 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="z-10 fade-in-up">
+                    <span class="text-rose-500 font-semibold tracking-wider uppercase text-sm mb-4 block">New Generation Skincare</span>
+                    <h1 class="text-5xl lg:text-7xl font-serif font-bold text-dark leading-tight mb-6">
+                        Reveal Your True <span class="text-primary italic">Glow</span>
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 max-w-lg leading-relaxed">
+                        Experience the ultimate luxury with FIVEX Cream. Formulated with five exclusive rare ingredients that rejuvenate, deeply hydrate, and restore your skin's youthful radiance.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="shop.html" class="bg-dark hover:bg-slate-900 text-white px-8 py-4 rounded-full font-medium transition-all shadow-xl hover:-translate-y-1 hover:shadow-2xl flex items-center">
+                            Explore FIVEX <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#benefits" class="bg-white hover:bg-rose-50 text-slate-800 border-2 border-slate-200 px-8 py-4 rounded-full font-medium transition-all hover:border-rose-200">
+                            View Benefits
+                        </a>
+                    </div>
+                </div>
+                <!-- Hero Image -->
+                <div class="relative z-10 fade-in-up" style="animation-delay: 0.2s;">
+                    <!-- Floating abstract blob behind image -->
+                    <div class="absolute inset-0 bg-rose-200 rounded-full blur-[60px] opacity-40 mix-blend-multiply"></div>
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop" alt="FIVEX Cream Jar" class="relative z-10 w-full max-w-lg mx-auto rounded-[2rem] shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500 border-8 border-white object-cover aspect-square">
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-4 z-20 animate-bounce cursor-default" style="animation-duration: 3s;">
+                        <div class="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center text-rose-500 text-xl">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-dark">100% Organic</p>
+                            <p class="text-xs text-slate-500">Pure ingredients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <h2 class="text-4xl font-serif font-bold text-dark mb-4">The Magic of FIVEX</h2>
+                <p class="text-slate-600 text-lg">Our revolutionary formula targets five visible signs of aging simultaneously.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="bg-light p-8 rounded-3xl text-center hover-lift fade-in-up border border-rose-100">
+                    <div class="w-20 h-20 mx-auto bg-white rounded-2xl shadow-sm flex items-center justify-center text-3xl text-primary mb-6 transform rotate-3">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif mb-3">Deep Hydration</h3>
+                    <p class="text-slate-600">Locks in moisture for 48 hours to give your skin a plumped, dewy finish.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-light p-8 rounded-3xl text-center hover-lift fade-in-up border border-rose-100" style="animation-delay: 0.1s;">
+                    <div class="w-20 h-20 mx-auto bg-white rounded-2xl shadow-sm flex items-center justify-center text-3xl text-primary mb-6 transform -rotate-3">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif mb-3">Anti-Aging</h3>
+                    <p class="text-slate-600">Visibly reduces the appearance of fine lines and wrinkles in just 14 days.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-light p-8 rounded-3xl text-center hover-lift fade-in-up border border-rose-100" style="animation-delay: 0.2s;">
+                    <div class="w-20 h-20 mx-auto bg-white rounded-2xl shadow-sm flex items-center justify-center text-3xl text-primary mb-6 transform rotate-3">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif mb-3">Radiant Glow</h3>
+                    <p class="text-slate-600">Revives dull skin tone and boosts natural luminosity for a youthful appearance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dive / Split Section -->
+    <section id="benefits" class="py-24 bg-rose-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Image -->
+                <div class="w-full lg:w-1/2 fade-in-up">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-rose-200 to-orange-200 rounded-3xl transform -rotate-2"></div>
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=800&auto=format&fit=crop" alt="Skin Care Ingredients" class="relative rounded-3xl shadow-lg w-full object-cover h-[500px]">
+                        
+                        <div class="absolute top-8 -right-8 bg-white p-6 rounded-2xl shadow-2xl max-w-[200px]">
+                            <p class="text-3xl font-serif text-primary font-bold mb-1">98%</p>
+                            <p class="text-sm text-slate-600 font-medium">Of women saw firmer skin in 2 weeks</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Content -->
+                <div class="w-full lg:w-1/2 fade-in-up">
+                    <h2 class="text-4xl font-serif font-bold text-dark mb-6">Nature meets Science.</h2>
+                    <p class="text-lg text-slate-600 mb-8">
+                        The FIVEX Complex is our proprietary blend. By combining high-grade botanical extracts with cutting-edge peptide technology, we've created a cream that doesn't just sit on the skin—it transforms it.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-rose-500 mt-1 mr-3 text-lg"></i>
+                            <div>
+                                <h4 class="font-bold text-dark">Hyaluronic Acid</h4>
+                                <p class="text-slate-500 text-sm">For intense, multi-level hydration.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-rose-500 mt-1 mr-3 text-lg"></i>
+                            <div>
+                                <h4 class="font-bold text-dark">Vitamin C & E</h4>
+                                <p class="text-slate-500 text-sm">Powerful antioxidants to protect and brighten.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-rose-500 mt-1 mr-3 text-lg"></i>
+                            <div>
+                                <h4 class="font-bold text-dark">Plant Stem Cells</h4>
+                                <p class="text-slate-500 text-sm">Accelerates cellular turnover.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="about.html" class="inline-flex items-center text-primary font-bold hover:text-rose-700 transition-colors text-lg border-b-2 border-primary pb-1">
+                        Read More About Our Formula <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-up">
+                    <i class="fas fa-quote-left text-6xl text-rose-200 mb-6"></i>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-8 leading-snug">
+                        "I've tried hundreds of creams. FIVEX is the first one that literally changed the texture of my skin overnight. It's a miracle in a jar."
+                    </h2>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop" alt="Customer" class="w-16 h-16 rounded-full object-cover">
+                        <div>
+                            <p class="font-bold text-dark text-lg">Sarah Jenkins</p>
+                            <p class="text-slate-500 text-sm flex text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 lg:gap-8 fade-in-up" style="animation-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=400&auto=format&fit=crop" class="rounded-2xl w-full h-64 object-cover transform translate-y-8 shadow-lg" alt="Lifestyle">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=400&auto=format&fit=crop" class="rounded-2xl w-full h-64 object-cover shadow-lg" alt="Lifestyle">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-dark relative overflow-hidden">
+        <div class="absolute inset-0 bg-rose-500 opacity-10 mix-blend-overlay"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10 fade-in-up">
+            <h2 class="text-4xl lg:text-5xl font-serif text-white font-bold mb-6">Ready to transform your skin?</h2>
+            <p class="text-rose-100 text-lg mb-10 max-w-2xl mx-auto">Join thousands of women who have already discovered the secret to ageless, glowing skin with FIVEX.</p>
+            <a href="shop.html" class="inline-block bg-primary hover:bg-white hover:text-primary text-white px-10 py-5 rounded-full font-bold text-lg transition-all shadow-xl hover:-translate-y-1">
+                Shop FIVEX Cream Today
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-16 pb-8 border-t border-rose-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="text-3xl font-serif font-bold text-primary tracking-widest block mb-4">FIVEX</a>
+                    <p class="text-slate-500 mb-6 text-sm">Premium skincare crafted with nature's finest ingredients to bring out your best glow.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-slate-500 hover:text-primary transition-colors text-sm">Home</a></li>
+                        <li><a href="about.html" class="text-slate-500 hover:text-primary transition-colors text-sm">About Us</a></li>
+                        <li><a href="shop.html" class="text-slate-500 hover:text-primary transition-colors text-sm">Shop</a></li>
+                        <li><a href="contact.html" class="text-slate-500 hover:text-primary transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Customer Care</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">FAQ</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">Shipping & Returns</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-primary transition-colors text-sm">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark mb-4 uppercase tracking-wider text-sm">Newsletter</h4>
+                    <p class="text-slate-500 text-sm mb-4">Subscribe for updates, tips, and exclusive offers.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Email address" class="w-full px-4 py-2 border border-rose-200 rounded-l-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary text-sm">
+                        <button type="button" class="bg-primary text-white px-4 py-2 rounded-r-md hover:bg-rose-600 transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-sm text-center md:text-left">&copy; 2026 FIVEX Beauty. All rights reserved.</p>
+                <div class="flex items-center gap-4 text-slate-400 text-2xl">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
